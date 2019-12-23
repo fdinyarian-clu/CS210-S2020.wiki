@@ -1,2 +1,2 @@
-Welcome to the CS210-S2020 wiki!
-[[https://en.wikipedia.org/wiki/California_Lutheran_University#/media/File:Regals_way_california_lutheran_university.jpg|alt=California_Lutheran_University]]
+                                                **Welcome to the CS210-S2020**
+[[http://studycalifornia.us/wp-content/uploads/CLU-1.png|alt=California_Lutheran_University]]
