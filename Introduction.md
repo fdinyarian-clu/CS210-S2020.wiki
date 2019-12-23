@@ -7,7 +7,7 @@
 [Setting Up a GitHub Repository Using NetBeans IDE](https://youtu.be/Ih9MFMuInjI)
 # Tutorial
 * JAVA
-[Java Quick Start Tutorial](https://netbeans.apache.org/kb/docs/java/quickstart.html)
+[Java Quick Start Tutorial](https://docs.oracle.com/javase/tutorial/)
 * Github with NetBeans
 [Using Git in Apache NetBeans](https://netbeans.apache.org/kb/docs/ide/git.html)
 * JAVA API
