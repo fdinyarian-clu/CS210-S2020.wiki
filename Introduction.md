@@ -12,3 +12,7 @@
 [Using Git in Apache NetBeans](https://netbeans.apache.org/kb/docs/ide/git.html)
 * Code Assistance
 [Code Assistance in the NetBeans](https://netbeans.org/kb/73/java/editor-codereference.html#codecompletion)
+# Coding Standards
+* [CamelCase](https://en.wikipedia.org/wiki/Camel_case)
+* [SnakeCase](https://en.wikipedia.org/wiki/Snake_case)
+* [Google Java Standards](https://google.github.io/styleguide/javaguide.html)
