@@ -1,0 +1,14 @@
+# Tools
+* NetBeans & JDK on Windows
+[How to Install NetBeans 11 IDE & Java JDK on Windows](https://youtu.be/yX-qG2Ooqzk)
+* NetBeans & JDK on Mac
+[How to Install Netbeans IDE on Mac OS X](https://youtu.be/n7JvUzBMFVc)
+* GitHub Repository Using NetBeans IDE
+[Setting Up a GitHub Repository Using NetBeans IDE](https://youtu.be/Ih9MFMuInjI)
+# Tutorial
+* JAVA
+[Java Quick Start Tutorial](https://netbeans.apache.org/kb/docs/java/quickstart.html)
+* Github with NetBeans
+[Using Git in Apache NetBeans](https://netbeans.apache.org/kb/docs/ide/git.html)
+* Code Assistance
+[Code Assistance in the NetBeans](https://netbeans.org/kb/73/java/editor-codereference.html#codecompletion)
