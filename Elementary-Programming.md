@@ -1,6 +1,6 @@
-# Declare and Manage Variables
-# String
-# Arrays 
-# Loops
-# Conditional Statements
-# Methods
+## Declare and Manage Variables
+## String
+## Arrays 
+## Loops
+## Conditional Statements
+## Methods
