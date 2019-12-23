@@ -10,8 +10,12 @@
 [Java Quick Start Tutorial](https://netbeans.apache.org/kb/docs/java/quickstart.html)
 * Github with NetBeans
 [Using Git in Apache NetBeans](https://netbeans.apache.org/kb/docs/ide/git.html)
+* JAVA API
+[Using the JAVA API Online Documentation](https://youtu.be/FiEBoI90kyg)
 * Code Assistance
 [Code Assistance in the NetBeans](https://netbeans.org/kb/73/java/editor-codereference.html#codecompletion)
+* Java doc gen
+[Using JavaDoc in NetBeans with Java](https://youtu.be/j9QqlcI6ALo)
 # Coding Standards
 * [CamelCase](https://en.wikipedia.org/wiki/Camel_case)
 * [SnakeCase](https://en.wikipedia.org/wiki/Snake_case)
