@@ -3,6 +3,8 @@
 [How to Install NetBeans 11 IDE & Java JDK on Windows](https://youtu.be/yX-qG2Ooqzk)
 * NetBeans & JDK on Mac
 [How to Install Netbeans IDE on Mac OS X](https://youtu.be/n7JvUzBMFVc)
+* Eclipse
+[How to Install Eclipse IDE](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers)
 * GitHub Repository Using NetBeans IDE
 [Setting Up a GitHub Repository Using NetBeans IDE](https://youtu.be/Ih9MFMuInjI)
 # Tutorial
