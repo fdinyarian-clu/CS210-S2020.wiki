@@ -6,6 +6,9 @@
 * Eclipse
 [How to Install Eclipse IDE](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers)
 --- [How to use Eclipse IDE](https://youtu.be/HmF3yQ_nj5Q)
+* JDK & IDE & Hello World
+[How to Install JDK, Eclipse IDE and your first program] (https://youtu.be/RAL4C7jhQ8A)
+
 * GitHub Repository Using NetBeans IDE
 [Setting Up a GitHub Repository Using NetBeans IDE](https://youtu.be/Ih9MFMuInjI)
 # Tutorial
