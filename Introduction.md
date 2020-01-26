@@ -26,5 +26,7 @@
 * [CamelCase](https://en.wikipedia.org/wiki/Camel_case)
 * [SnakeCase](https://en.wikipedia.org/wiki/Snake_case)
 * [Google Java Standards](https://google.github.io/styleguide/javaguide.html)
+* [Flowchart Guide](https://www.gliffy.com/blog/how-to-flowchart-basic-symbols-part-1-of-3)
+* [Technical Requirements Writing](https://en.wikiversity.org/wiki/Technical_writing/Specification)
 # History
 * [History Of Java Programming Language](https://youtu.be/i6AZdFxTK9I)
